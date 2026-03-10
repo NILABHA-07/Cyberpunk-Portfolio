@@ -68,7 +68,7 @@ export default function ExperienceSection() {
         </motion.div>
 
         {/* Timeline */}
-        <div className="relative">
+        <div className="relative overflow-hidden" style={{ isolation: 'isolate' }}>
           {/* Vertical glowing line */}
           <div
             className="absolute left-4 md:left-6 top-0 bottom-0 w-px"
