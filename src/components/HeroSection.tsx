@@ -21,7 +21,7 @@ export default function HeroSection() {
     <section
       id="hero"
       className="relative min-h-screen flex flex-col items-center justify-center text-center px-6"
-      style={{ zIndex: 1 }}
+      style={{ zIndex: 1, isolation: 'isolate' }}
     >
       {/* Status line */}
       <motion.div

@@ -41,7 +41,7 @@ export default function App() {
       <CustomCursor />
       <Scene />
       <Navbar />
-      <main className="relative" style={{ zIndex: 1 }}>
+      <main className="relative" style={{ zIndex: 1, isolation: 'isolate' }}>
         <HeroSection />
         <AboutSection />
         <SkillsSection />

@@ -177,7 +177,7 @@ function HoloGrid() {
 /* ── Main Scene ── */
 export default function Scene() {
   return (
-    <div className="fixed inset-0 -z-10" style={{ zIndex: 0 }}>
+    <div className="fixed inset-0" style={{ zIndex: -1, pointerEvents: 'none', isolation: 'isolate' }}>
       <Canvas
         camera={{ position: [0, 0, 12], fov: 60 }}
         gl={{ antialias: true, alpha: false }}
